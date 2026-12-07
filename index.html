@@ -186,6 +186,7 @@
     .btn-white:hover{background:var(--cta-d);transform:translateY(-2px);box-shadow:0 10px 32px rgba(232,114,74,0.30)}
     .btn-ghost{background:transparent;color:var(--ink2);border:2px solid var(--a1);border-radius:var(--r);padding:15px 28px;font-family:'Nunito',sans-serif;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s;display:inline-flex;align-items:center;gap:8px}
     .btn-ghost:hover{background:var(--a4);border-color:var(--a1)}
+    .hero-trust-line{display:none}
     .hero-trust-row{display:flex;gap:24px;flex-wrap:wrap}
     .hero-trust-item{display:flex;align-items:center;gap:8px;color:var(--ink2);font-size:13px;font-weight:600}
     .hero-trust-item svg{flex-shrink:0;color:var(--a1)}
@@ -482,11 +483,12 @@
       .hero h1{font-size:clamp(28px,7.5vw,42px);margin-bottom:14px}
       .hero-desc{font-size:16px;margin-bottom:20px}
       .hero-btns{gap:10px;margin-bottom:22px}
-      .hero-trust-row{gap:8px 16px;margin-top:2px}
-      .hero-trust-item{font-size:12px}
-      .hero-trust-item:nth-child(2){display:none}
+      .hero-btns .btn-ghost{background:none;border:none;box-shadow:none;color:var(--muted);text-decoration:underline;text-underline-offset:3px;font-size:13px;font-weight:700;padding:4px 0;width:auto;align-self:center}
+      .hero-trust-row{display:none}
+      .hero-trust-line{display:block;text-align:center;font-size:12px;font-weight:600;color:var(--muted);margin:4px 0 14px}
       .rating-strip{gap:10px;padding:12px 14px;margin-top:14px;flex-wrap:wrap}
       .rating-div{display:none}
+      .rating-strip>div:last-child{display:none}
       .btn-white,.btn-ghost{font-size:14px;padding:13px 22px}
       .svc-section,.spec-section,.trust-section,.rev-section,.app-section,.art-section,.dist-section,.cta-section,.faq-section,.how-section{padding:56px 20px}
       .svc-grid,.spec-grid,.art-grid,.rev-grid{grid-template-columns:1fr}
@@ -632,6 +634,7 @@
         <a href="tel:+74957293738" class="btn-white">📞 Позвонить — расскажем бесплатно</a>
         <a href="#" class="btn-ghost" id="heroBtn">Оставить заявку</a>
       </div>
+      <p class="hero-trust-line">Отвечают операторы с опытом 10+ лет в поддержке ГВ</p>
       <div class="hero-trust-row">
         <div class="hero-trust-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
