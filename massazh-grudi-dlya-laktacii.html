@@ -266,7 +266,15 @@
       .urgency-txt{font-size:12px}
       .urgency-txt span{display:none}
       .urgency-phones{flex-wrap:wrap}
-      .local-hero{padding:22px 20px 34px}
+      .local-hero{
+        padding:22px 20px 34px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
       .breadcrumb{margin-bottom:12px}
       .page-eyebrow{margin-bottom:8px}
       .local-hero h1{margin-bottom:12px}
@@ -374,6 +382,25 @@
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
