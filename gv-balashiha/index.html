@@ -66,6 +66,19 @@
    "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Медицинская лицензия ЛО-50-01-009051"}}
   </script>
   <link href="/fonts/fonts.css" rel="stylesheet" />
+  <!-- ВРЕМЕННО: точечная правка отступов первого экрана для одной страницы,
+       обкатываем перед переносом в общий district.css -->
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{padding:24px 20px 36px}
+      .local-hero-grid{gap:20px}
+    }
+  </style>
 </head>
 <body>
 
@@ -136,7 +149,7 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Балашихе — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Нужна помощь с ГВ? Позвоните — бесплатно расскажем, что делать. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
       
@@ -157,9 +170,7 @@
       <div>
         <div class="local-eyebrow">г. Балашиха (МО) · Ближнее Подмосковье — восток</div>
         <h1>Консультант по ГВ и лактации в Балашихе — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» выезжает в Балашиху с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.  Наш консультант по ГВ и лактации в Балашихе приедет к вам домой в день обращения.</p>
-        <div class="local-hero-btns">
-        </div>
+        <p class="local-hero-desc">Центр «Кормилица» выезжает в Балашиху с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
