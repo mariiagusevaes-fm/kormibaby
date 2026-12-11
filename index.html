@@ -478,7 +478,12 @@
       .hd{padding:0 16px;height:64px}
       .mob-nav{top:64px}
       .logo-tag{display:none}
-      .hero{padding:28px 20px 28px;min-height:auto}
+      .hero{
+        padding:28px 20px 28px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+      }
       .hero-badge{margin-bottom:10px;padding:5px 14px;font-size:11px}
       .hero h1{font-size:clamp(28px,7.5vw,42px);margin-bottom:12px}
       .hero-desc{font-size:16px;margin-bottom:16px}
@@ -611,11 +616,29 @@
     <div class="urgency-txt">💛 Позвоните — бесплатно расскажем, что делать. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones" style="gap:28px">
       <a href="tel:+74957293738" aria-label="+7 (495) 729-37-38, горячая линия">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
 
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 <!-- HERO -->
