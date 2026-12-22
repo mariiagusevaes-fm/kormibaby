@@ -57,6 +57,34 @@
     <link rel="stylesheet" href="/css/district.css">
   
   <link href="/fonts/fonts.css" rel="stylesheet" />
+  <!-- ВРЕМЕННО: точечная правка отступов первого экрана для одной страницы,
+       обкатываем перед переносом в общий district.css -->
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .urgency-phones{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{
+        padding:24px 20px 36px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
+      .local-hero-grid{gap:20px}
+    }
+    .call-feature span:first-child{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:18px;height:18px;border-radius:50%;flex-shrink:0;
+      background:var(--mint);color:#fff;font-size:11px;font-weight:800;
+      font-style:normal;
+    }
+  </style>
 </head>
 <body>
 
@@ -127,13 +155,32 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Химках — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Нужна помощь с ГВ? Позвоните — бесплатно расскажем, что делать. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
@@ -142,19 +189,17 @@
   <div class="local-hero-inner">
     <nav class="breadcrumb" aria-label="Хлебные крошки">
       <a href="/">Главная</a><span aria-hidden="true">→</span>
-      <span class="breadcrumb-cur" aria-current="page">Специалист по ГВ в Химки</span>
+      <span class="breadcrumb-cur" aria-current="page">Химки</span>
     </nav>
     <div class="local-hero-grid">
       <div>
         <div class="local-eyebrow">г. Химки · Ближнее Подмосковье — север</div>
         <h1>Консультант по ГВ и лактации в Химках — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» выезжает в Химки с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.  Наш консультант по ГВ и лактации в Химках приедет к вам домой в день обращения.</p>
-        <div class="local-hero-btns">
-        </div>
+        <p class="local-hero-desc">Центр «Кормилица» помогает с 2006 года: расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ — в любое время суток.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
-        <div class="call-card-sub">Перезвоним в течение 5 минут. Скажем примерное время приезда.</div>
+        <div class="call-card-sub">Свяжемся в течение 5 минут и скажем примерное время приезда.</div>
         <a href="#" class="call-btn" id="cardBtn">Перезвоните мне →</a>
         <div class="call-phones">
           <a href="tel:+74957293738">📞 +7 (495) 729-37-38</a>
@@ -162,10 +207,10 @@
         </div>
         <hr class="call-divider" />
         <div class="call-features">
-          <div class="call-feature"><span>✅</span>Выезд в день обращения</div>
-          <div class="call-feature"><span>✅</span>Работаем круглосуточно</div>
-          <div class="call-feature"><span>✅</span>Медицинская лицензия</div>
-          <div class="call-feature"><span>✅</span>Стаж специалистов от 16 лет</div>
+          <div class="call-feature"><span>✓</span>Выезд в день обращения</div>
+          <div class="call-feature"><span>✓</span>Работаем круглосуточно</div>
+          <div class="call-feature"><span>✓</span>Медицинская лицензия</div>
+          <div class="call-feature"><span>✓</span>Стаж специалистов от 16 лет</div>
           
         </div>
       </div>
@@ -233,7 +278,7 @@
 <!-- О РАЙОНЕ -->
 <section class="local-info fi">
   <div class="local-info-inner">
-    
+    <div class="sec-eyebrow">г. Химки и соседние районы</div>
     <h2 class="sec-ttl">Работаем по всем Химкам</h2>
     <div class="local-info-grid">
       <div>
