@@ -43,13 +43,13 @@
     {"@type":"Question","name":"Приедет ли специалист по ГВ в Крылатское ночью?","acceptedAnswer":{"@type":"Answer","text":"Да. Центр «Кормилица» работает круглосуточно без выходных. Операторы принимают звонки 24/7, специалист приедет в Крылатское в любое время суток, включая ночь и праздники."}},
     {"@type":"Question","name":"Какая цена на выезд специалиста в Крылатское?","acceptedAnswer":{"@type":"Answer","text":"Выезд специалиста в Крылатское стоит 9 000 рублей днём, 12 000 вечером и 15 000 ночью и в праздники."}},
     {"@type":"Question","name":"Сколько ждать специалиста в Крылатском?","acceptedAnswer":{"@type":"Answer","text":"Специалист приедет в Крылатское в день обращения. Время в пути обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания."}},
-    {"@type":"Question","name":"Приедете ли в районы по соседству с Крылатским?","acceptedAnswer":{"@type":"Answer","text":"Да, также выезжаем в Кунцево, Строгино и Фили-Давыдково. Если вы живёте рядом с Крылатским, звоните, уточним возможность выезда."}},
+    {"@type":"Question","name":"Приедете ли в районы по соседству с Крылатским?","acceptedAnswer":{"@type":"Answer","text":"Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город."}},
     {"@type":"Question","name":"Нужно ли как-то готовиться к визиту специалиста?","acceptedAnswer":{"@type":"Answer","text":"Нет. Можно покормить ребёнка как обычно незадолго до приезда специалиста, так даже проще оценить ситуацию. Никаких специальных приготовлений не требуется."}},
     {"@type":"Question","name":"Можно ли кормить ребёнка при лактостазе?","acceptedAnswer":{"@type":"Answer","text":"Да, и нужно. На любом этапе лактостаза и серозного мастита ребёнку не навредит молоко даже при воспалении. Прекращение кормления только ухудшит ситуацию."}},
     {"@type":"Question","name":"Можно обратиться, если уже пробовали что-то сами?","acceptedAnswer":{"@type":"Answer","text":"Да, подойдёт любая ситуация, даже если вы уже пробовали справиться сами или обращались в другую клинику. Специалист оценит ситуацию заново."}},
     {"@type":"Question","name":"Можно получить консультацию без выезда специалиста?","acceptedAnswer":{"@type":"Answer","text":"Да, есть формат онлайн-консультации. Он подходит, если нужно разобраться в ситуации или пока непонятно, требуется ли вообще выезд."}},
     {"@type":"Question","name":"А если вызов окажется ложной тревогой?","acceptedAnswer":{"@type":"Answer","text":"Ничего страшного. Специалист всё равно осмотрит грудь, расскажет, как избежать проблемы в будущем, и ответит на вопросы по кормлению. Выезд того стоит даже ради профилактики."}},
-    {"@type":"Question","name":"Что делать, если я не уверена, нужен ли вообще выезд?","acceptedAnswer":{"@type":"Answer","text":"Позвоните, оператор бесплатно расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста."}}
+    {"@type":"Question","name":"Что делать, если я не уверена, нужен ли вообще выезд?","acceptedAnswer":{"@type":"Answer","text":"Позвоните, оператор расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста."}}
   ]}
   </script>
 
@@ -57,17 +57,34 @@
 
 
     <link rel="stylesheet" href="/css/district.css">
-<script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness",
-   "name":"Кормилица — консультант по ГВ в Крылатском",
-   "description":"Консультант по грудному вскармливанию в Крылатском. Расцеживание лактостаза, прикладывание, помощь с лактацией — выезд на дом круглосуточно.",
-   "url":"https://kormybaby.ru/gv-krylatskoe",
-   "telephone": "+74957293738",
-   "areaServed":{"@type":"Place","name":"Крылатское"},
-   "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
-   "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Медицинская лицензия ЛО-50-01-009051"}}
-  </script>
+
   <link href="/fonts/fonts.css" rel="stylesheet" />
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .urgency-phones{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{
+        padding:24px 20px 36px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
+      .local-hero-grid{gap:20px}
+    }
+    .call-feature span:first-child{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:18px;height:18px;border-radius:50%;flex-shrink:0;
+      background:var(--mint);color:#fff;font-size:11px;font-weight:800;
+      font-style:normal;
+    }
+  </style>
 </head>
 <body>
 
@@ -92,7 +109,7 @@
           <option>Другое</option>
         </select>
       </div>
-      <button class="modal-btn" id="modalSend">Перезвоните мне →</button>
+      <button class="modal-btn" id="modalSend">Заказать звонок</button>
       <p class="modal-note">Нажимая кнопку, вы соглашаетесь с <a href="/privacy">политикой конфиденциальности</a></p>
     </div>
   </div>
@@ -140,13 +157,32 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Крылатском — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Лактостаз, боль, трещины? Специалист приедет и поможет уже сегодня. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
@@ -154,31 +190,28 @@
 <section class="local-hero">
   <div class="local-hero-inner">
     <nav class="breadcrumb" aria-label="Хлебные крошки">
-      <a href="/">Главная</a><span aria-hidden="true">→</span>
-      <span class="breadcrumb-cur" aria-current="page">Специалист по ГВ в Крылатском</span>
+      <a href="/">Главная</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-cur" aria-current="page">Крылатское</span>
     </nav>
     <div class="local-hero-grid">
       <div>
-        <div class="local-eyebrow">Крылатское · Западный округ</div>
-        <h1>Консультант по ГВ и лактации в Крылатском — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» работает в Крылатском с 2006 года. Если грудь налилась и болит, поднялась температура или просто не получается наладить кормление, позвоните: приедем в день обращения, в любое время суток. Специалист осмотрит ситуацию на месте, аккуратно расцедит лактостаз, если он уже есть, и покажет, как кормить дальше без боли.</p>
-        <div class="local-hero-btns">
-        </div>
+        <h1>Консультант по ГВ и лактации в Крылатском выезжает на дом</h1>
+        <p class="local-hero-desc">Помогаем с 2006 года: расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ в любое время суток.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
-        <div class="call-card-sub">Перезвоним в течение 5 минут. Скажем примерное время приезда.</div>
-        <a href="#" class="call-btn" id="cardBtn">Перезвоните мне →</a>
+        <div class="call-card-sub">Свяжемся в течение 5 минут и скажем примерное время приезда.</div>
+        <a href="#" class="call-btn" id="cardBtn">Заказать звонок</a>
         <div class="call-phones">
           <a href="tel:+74957293738">📞 +7 (495) 729-37-38</a>
-          
+
         </div>
         <hr class="call-divider" />
         <div class="call-features">
-          <div class="call-feature"><span>✅</span>Выезд в день обращения</div>
-          <div class="call-feature"><span>✅</span>Работаем круглосуточно</div>
-          <div class="call-feature"><span>✅</span>Медицинская лицензия</div>
-          <div class="call-feature"><span>✅</span>Стаж специалистов от 16 лет</div>
+          <div class="call-feature"><span>✓</span>Выезд в день обращения</div>
+          <div class="call-feature"><span>✓</span>Работаем круглосуточно</div>
+          <div class="call-feature"><span>✓</span>Медицинская лицензия</div>
+          <div class="call-feature"><span>✓</span>Стаж специалистов от 16 лет</div>
 
         </div>
       </div>
@@ -216,7 +249,7 @@
   <div class="services-inner">
     <div class="sec-eyebrow">Услуги в Крылатском</div>
     <h2 class="sec-ttl">Чем можем помочь</h2>
-    <p class="sec-desc">Специалисты центра «Кормилица» приезжают по всему Крылатскому и соседним районам: Кунцево, Строгино и Фили-Давыдково. Работаем 24/7, включая праздники.</p>
+    <p class="sec-desc">Специалисты центра «Кормилица» приезжают в Крылатское, а также готовы выехать в любую точку Московской области. Работаем 24/7, включая праздники.</p>
     <div class="services-grid">
       <div class="svc-card">
         <span class="svc-ico">🤱</span>
@@ -246,20 +279,20 @@
 <!-- О РАЙОНЕ -->
 <section class="local-info fi">
   <div class="local-info-inner">
-    <div class="sec-eyebrow">Крылатское и соседние районы</div>
+    <div class="sec-eyebrow">О районе</div>
     <h2 class="sec-ttl">Работаем по всему Крылатскому</h2>
     <div class="local-info-grid">
       <div>
         <p>Крылатское — один из самых зелёных районов Москвы: рядом Крылатские холмы и гребной канал, построенный ещё к Олимпиаде-80. Район считается спокойным и экологически благополучным по меркам города.</p>
-        <p style="margin-top:14px">Основная часть домов расположена в пешей доступности от станции метро «Крылатское», от метро до большинства домов 5–10 минут пешком.</p>
-        <p style="margin-top:14px">Выезжаем в Крылатское регулярно, а также в соседние Кунцево, Строгино и Фили-Давыдково — маршрут давно отработан. В этот район нередко выезжает Лариса Третьякова, специалист высшей категории со стажем 30 лет, хотя приехать может и любой другой специалист центра.</p>
+        <p style="margin-top:14px">Рожениц из Крылатского обычно направляют в роддом ЦКБ на улице Маршала Тимошенко, 15 — он ближе всего к метро «Крылатское». Для планового наблюдения за ребёнком работает детская поликлиника №130 (улица Крылатские Холмы, 5).</p>
+        <p style="margin-top:14px">В этот район нередко выезжает Лариса Третьякова, специалист высшей категории со стажем 30 лет, хотя приехать может и любой другой специалист центра.</p>
       </div>
       <div class="area-facts">
         <div class="area-fact">
           <span class="area-fact-ico">📍</span>
           <div class="area-fact-body">
-            <strong>Соседние районы</strong>
-            Кунцево, Строгино, Фили-Давыдково
+            <strong>Зона выезда</strong>
+            Вся Московская область и соседние регионы
           </div>
         </div>
         <div class="area-fact">
@@ -312,7 +345,7 @@
   <div style="max-width:900px;margin:0 auto">
     <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Что происходит на визите</div>
     <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Как проходит визит специалиста в Крылатском</h2>
-    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Визит обычно занимает 40–60 минут. Специалист сначала расспрашивает о ситуации и осматривает грудь, затем аккуратно, без боли, расцеживает уплотнение руками, без агрессивных техник и молокоотсоса на полную мощность. После этого показывает, как приложить ребёнка так, чтобы грудь опорожнялась равномерно и застой не вернулся, и отвечает на вопросы по кормлению в целом. Если что-то не получится повторить самостоятельно, можно написать специалисту позже.</p>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Заранее сказать, сколько займёт визит, сложно — специалист не смотрит на часы и остаётся ровно столько, сколько нужно в конкретной ситуации. Сначала расспрашивает о ситуации и осматривает грудь, затем аккуратно, без боли, расцеживает уплотнение руками, без агрессивных техник и молокоотсоса на полную мощность. После этого показывает, как приложить ребёнка так, чтобы грудь опорожнялась равномерно и застой не вернулся, и отвечает на вопросы по кормлению в целом. Если что-то не получится повторить самостоятельно, можно написать специалисту позже.</p>
   </div>
 </section>
 
@@ -331,8 +364,8 @@
       </div>
       <div class="prices-cta">
         <h3>Нужна помощь?</h3>
-        <p>Позвоните, и мы бесплатно подскажем, что делать в вашей ситуации. Работаем в Крылатском и приедем в день обращения.</p>
-        <a href="#" class="btn-coral-full" id="pricesBtn">Перезвоните мне →</a>
+        <p>Позвоните, если нужна помощь, и мы разберёмся в вашей ситуации.</p>
+        <a href="#" class="btn-coral-full" id="pricesBtn">Заказать звонок</a>
         <div class="cta-phones">
           <a href="tel:+74957293738">+7 (495) 729-37-38</a>
           
@@ -380,7 +413,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Приедете ли в районы по соседству с Крылатским?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Да, также выезжаем в Кунцево, Строгино и Фили-Давыдково. Если вы живёте рядом с Крылатским, звоните, уточним возможность выезда.</div>
+        <div class="faq-a">Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Нужно ли как-то готовиться к визиту специалиста?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -404,7 +437,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Что делать, если я не уверена, нужен ли вообще выезд?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Позвоните, оператор бесплатно расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста.</div>
+        <div class="faq-a">Позвоните, оператор расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста.</div>
       </div>
 
     </div>
@@ -476,11 +509,12 @@
       <div class="ft-col">
         <h5>Районы</h5>
         <ul>
-          <li><a href="/gv-kuntsevo">Кунцево</a></li>
-          <li><a href="/gv-strogino">Строгино</a></li>
+          <li><a href="/gv-tushino">Тушино</a></li>
           <li><a href="/gv-mitino">Митино</a></li>
-          <li><a href="/gv-himki">Химки</a></li>
-          <li><a href="/gv-krasnogorsk">Красногорск</a></li>
+          <li><a href="/gv-strogino">Строгино</a></li>
+          <li><a href="/gv-khovrino">Ховрино</a></li>
+          <li><a href="/gv-medvedkovo">Медведково</a></li>
+          <li><a href="/#districts">Все районы →</a></li>
         </ul>
       </div>
       <div class="ft-col">
