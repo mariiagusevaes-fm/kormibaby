@@ -137,12 +137,12 @@
     .price-row-name{font-size:14px;color:var(--ink);font-weight:500;line-height:1.4}
     .price-row-amount{font-family:'Lora',serif;font-size:17px;font-weight:700;color:var(--mint);white-space:nowrap}
     .price-note{font-size:13px;color:var(--muted);margin-top:16px;line-height:1.6}
-    .prices-cta{background:var(--mint-pale);border-radius:var(--r);padding:28px;border:1.5px solid var(--border2)}
+    .prices-cta{background:var(--mint-pale);border-radius:var(--r);padding:28px;border:1.5px solid var(--border2);text-align:center}
     .prices-cta h3{font-family:'Lora',serif;font-size:20px;font-weight:500;color:var(--ink);margin-bottom:8px}
     .prices-cta p{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:16px}
-    .btn-coral-full{display:block;text-align:center;background:var(--coral);color:#fff;border:none;border-radius:var(--rsm);padding:13px;font-family:'Nunito',sans-serif;font-size:14px;font-weight:800;cursor:pointer;text-decoration:none;transition:background .2s;margin-bottom:10px}
+    .btn-coral-full{display:block;text-align:center;background:var(--coral);color:#fff;border:none;border-radius:var(--rsm);padding:13px;font-family:'Nunito',sans-serif;font-size:14px;font-weight:800;cursor:pointer;text-decoration:none;transition:background .2s;margin-bottom:18px}
     .btn-coral-full:hover{background:var(--coral-dark)}
-    .cta-phones{display:flex;flex-direction:column;gap:4px}
+    .cta-phones{display:flex;flex-direction:column;gap:4px;align-items:center}
     .cta-phones a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
     .cta-phones a:hover{color:var(--mint)}
 
