@@ -86,11 +86,11 @@
 
     /* Карточка вызова */
     .call-card{background:var(--white);border-radius:var(--r);border:1.5px solid var(--border);padding:28px;box-shadow:var(--shadow)}
-    .call-card-ttl{font-family:'Lora',serif;font-size:20px;font-weight:500;color:var(--ink);margin-bottom:6px}
+    .call-card-ttl{font-family:'Lora',serif;font-size:20px;font-weight:500;color:var(--ink);margin-bottom:6px;text-align:center}
     .call-card-sub{font-size:13px;color:var(--muted);margin-bottom:20px;line-height:1.5}
     .call-btn{display:block;text-align:center;background:var(--coral);color:#fff;border:none;border-radius:var(--rsm);padding:14px;font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;transition:background .2s;margin-bottom:12px;width:100%}
     .call-btn:hover{background:var(--coral-dark)}
-    .call-phones{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+    .call-phones{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;align-items:center}
     .call-phones a{font-size:16px;font-weight:700;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:6px}
     .call-phones a:hover{color:var(--mint)}
     .call-divider{border:none;border-top:1px solid var(--border);margin:12px 0}
