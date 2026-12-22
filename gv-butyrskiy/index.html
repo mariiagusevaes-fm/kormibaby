@@ -43,29 +43,46 @@
     {"@type":"Question","name":"Работаете ли вы в Бутырский район по ночам?","acceptedAnswer":{"@type":"Answer","text":"Да. Центр «Кормилица» работает круглосуточно без выходных. Операторы принимают звонки 24/7, специалист приедет в Бутырский район в любое время суток — включая ночь и праздники."}},
     {"@type":"Question","name":"Сколько стоит расцеживание лактостаза в Бутырском районе?","acceptedAnswer":{"@type":"Answer","text":"Выезд специалиста в Бутырский район — дневное время 9 000 рублей, вечернее 12 000 рублей, ночь и праздники 15 000 рублей."}},
     {"@type":"Question","name":"Через сколько приедет специалист после звонка в Бутырский район?","acceptedAnswer":{"@type":"Answer","text":"Специалист приедет в Бутырский район в день обращения. Время в пути — обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания."}},
-    {"@type":"Question","name":"Работаете ли вы и в окрестностях, граничащих с Бутырским районом?","acceptedAnswer":{"@type":"Answer","text":"Да — также выезжаем в Отрадное, Марьина Роща и Тимирязевский. Если вы живёте рядом с Бутырским районом — звоните, уточним возможность выезда."}},
+    {"@type":"Question","name":"Работаете ли вы и в окрестностях, граничащих с Бутырским районом?","acceptedAnswer":{"@type":"Answer","text":"Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город."}},
     {"@type":"Question","name":"Больно ли расцеживание?","acceptedAnswer":{"@type":"Answer","text":"Специалисты работают максимально бережно — большинство мам говорят, что было терпимо, хотя боялись. При правильной технике грудь не должна болеть сильнее, чем при нагрубании."}},
     {"@type":"Question","name":"Это безопасно для ребёнка?","acceptedAnswer":{"@type":"Answer","text":"Да, все техники, которые использует специалист, безопасны и не влияют на состав молока. Кормить ребёнка можно сразу после визита."}},
-    {"@type":"Question","name":"Что делать, если я не уверена, нужен ли вообще выезд?","acceptedAnswer":{"@type":"Answer","text":"Позвоните — оператор бесплатно расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста."}},
+    {"@type":"Question","name":"Что делать, если я не уверена, нужен ли вообще выезд?","acceptedAnswer":{"@type":"Answer","text":"Позвоните, оператор расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста."}},
     {"@type":"Question","name":"Работаете ли вы с проблемами груди, не связанными с ГВ?","acceptedAnswer":{"@type":"Answer","text":"Специалисты центра специализируются именно на грудном вскармливании — лактостазе, мастите, прикладывании и лактации. По другим вопросам маммологии лучше обратиться к профильному врачу."}}
   ]}
   </script>
 
   <link rel="preconnect" href="https://mc.yandex.ru" />
-  
-  
+
+
     <link rel="stylesheet" href="/css/district.css">
-<script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness",
-   "name":"Кормилица — консультант по ГВ в Бутырском районе",
-   "description":"Консультант по грудному вскармливанию в Бутырском районе. Расцеживание лактостаза, прикладывание, помощь с лактацией — выезд на дом круглосуточно.",
-   "url":"https://kormybaby.ru/gv-butyrskiy",
-   "telephone": "+74957293738",
-   "areaServed":{"@type":"Place","name":"Бутырский, Москва и МО"},
-   "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
-   "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Медицинская лицензия ЛО-50-01-009051"}}
-  </script>
+
   <link href="/fonts/fonts.css" rel="stylesheet" />
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .urgency-phones{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{
+        padding:24px 20px 36px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
+      .local-hero-grid{gap:20px}
+    }
+    .call-feature span:first-child{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:18px;height:18px;border-radius:50%;flex-shrink:0;
+      background:var(--mint);color:#fff;font-size:11px;font-weight:800;
+      font-style:normal;
+    }
+  </style>
 </head>
 <body>
 
@@ -90,7 +107,7 @@
           <option>Другое</option>
         </select>
       </div>
-      <button class="modal-btn" id="modalSend">Перезвоните мне →</button>
+      <button class="modal-btn" id="modalSend">Заказать звонок</button>
       <p class="modal-note">Нажимая кнопку, вы соглашаетесь с <a href="/privacy">политикой конфиденциальности</a></p>
     </div>
   </div>
@@ -138,13 +155,32 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Бутырском районе — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Лактостаз, боль, трещины? Специалист приедет и поможет уже сегодня. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
@@ -152,32 +188,29 @@
 <section class="local-hero">
   <div class="local-hero-inner">
     <nav class="breadcrumb" aria-label="Хлебные крошки">
-      <a href="/">Главная</a><span aria-hidden="true">→</span>
-      <span class="breadcrumb-cur" aria-current="page">Специалист по ГВ в Бутырском районе</span>
+      <a href="/">Главная</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-cur" aria-current="page">Бутырский район</span>
     </nav>
     <div class="local-hero-grid">
       <div>
-        <div class="local-eyebrow">Бутырский район · СВАО — север Москвы</div>
-        <h1>Консультант по ГВ и лактации в Бутырском районе — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» выезжает в Бутырский район с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.  Наш консультант по ГВ и лактации в Бутырском районе приедет к вам домой в день обращения.</p>
-        <div class="local-hero-btns">
-        </div>
+        <h1>Консультант по ГВ и лактации в Бутырском районе выезжает на дом</h1>
+        <p class="local-hero-desc">Помогаем с 2006 года: расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ в любое время суток.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
-        <div class="call-card-sub">Перезвоним в течение 5 минут. Скажем примерное время приезда.</div>
-        <a href="#" class="call-btn" id="cardBtn">Перезвоните мне →</a>
+        <div class="call-card-sub">Свяжемся в течение 5 минут и скажем примерное время приезда.</div>
+        <a href="#" class="call-btn" id="cardBtn">Заказать звонок</a>
         <div class="call-phones">
           <a href="tel:+74957293738">📞 +7 (495) 729-37-38</a>
-          
+
         </div>
         <hr class="call-divider" />
         <div class="call-features">
-          <div class="call-feature"><span>✅</span>Выезд в день обращения</div>
-          <div class="call-feature"><span>✅</span>Работаем круглосуточно</div>
-          <div class="call-feature"><span>✅</span>Медицинская лицензия</div>
-          <div class="call-feature"><span>✅</span>Стаж специалистов от 16 лет</div>
-          
+          <div class="call-feature"><span>✓</span>Выезд в день обращения</div>
+          <div class="call-feature"><span>✓</span>Работаем круглосуточно</div>
+          <div class="call-feature"><span>✓</span>Медицинская лицензия</div>
+          <div class="call-feature"><span>✓</span>Стаж специалистов от 16 лет</div>
+
         </div>
       </div>
     </div>
@@ -214,7 +247,7 @@
   <div class="services-inner">
     <div class="sec-eyebrow">Услуги в Бутырском районе</div>
     <h2 class="sec-ttl">Чем можем помочь</h2>
-    <p class="sec-desc">Специалисты центра «Кормилица» приезжают по всему Бутырскому району и соседним районам: Отрадное, Марьина Роща, Тимирязевский, Бибирево. Работаем 24/7 включая праздники.</p>
+    <p class="sec-desc">Специалисты центра «Кормилица» приезжают в Бутырский район, а также готовы выехать в любую точку Московской области. Работаем 24/7, включая праздники.</p>
     <div class="services-grid">
       <div class="svc-card">
         <span class="svc-ico">🤱</span>
@@ -244,19 +277,19 @@
 <!-- О РАЙОНЕ -->
 <section class="local-info fi">
   <div class="local-info-inner">
-    <div class="sec-eyebrow">Бутырский район и соседние районы</div>
+    <div class="sec-eyebrow">О районе</div>
     <h2 class="sec-ttl">Работаем по всему Бутырскому району</h2>
     <div class="local-info-grid">
       <div>
-        <p>Бутырский район находится на севере Москвы, в САО — семей с маленькими детьми здесь много. Выезжаем в Бутырский район круглосуточно.</p>
-        <p>Также выезжаем в соседние районы: <strong>Отрадное, Тимирязевский</strong>. Время в пути зависит от загруженности дорог — обычно около 2 часов.</p>
+        <p>Бутырский район находится на севере Москвы, в САО, между Савёловским и Дмитровским направлениями — семей с маленькими детьми здесь много.</p>
+        <p style="margin-top:14px">Прямо в районе работает роддом клиники «Мать и дитя» Савёловская (Большая Новодмитровская улица, 23, строение 2, рядом с метро «Савёловская»). Для планового наблюдения за ребёнком работает детская поликлиника №15 (Бутырская улица, 65/68, рядом с метро «Дмитровская»).</p>
       </div>
       <div class="area-facts">
         <div class="area-fact">
           <span class="area-fact-ico">📍</span>
           <div class="area-fact-body">
-            <strong>Соседние районы</strong>
-            Отрадное, Тимирязевский
+            <strong>Зона выезда</strong>
+            Вся Московская область и соседние регионы
           </div>
         </div>
         <div class="area-fact">
@@ -278,6 +311,41 @@
   </div>
 </section>
 
+<!-- КОГДА ЗВОНИТЬ -->
+<section class="fi" style="background:#fff;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Когда нужна помощь</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Когда стоит позвонить в Бутырский район</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7;margin-bottom:18px">Не всегда с первого раза понятно, насколько ситуация серьёзная. Обратите внимание на эти признаки — с ними лучше не затягивать со звонком:</p>
+    <ul style="font-size:15px;color:#1C2B25;line-height:1.9;padding-left:22px;margin:0">
+      <li>Грудь стала твёрдой и болезненной в одном месте, уплотнение не проходит после кормления</li>
+      <li>Температура поднялась выше 38° вместе с застоем</li>
+      <li>Появились трещины на сосках, и кормление причиняет боль</li>
+      <li>Ребёнок хуже берёт грудь, капризничает или медленно прибавляет в весе</li>
+      <li>Хочется, чтобы специалист посмотрел и подтвердил правильность ваших действий</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ПРИЧИНЫ -->
+<section class="fi" style="background:#F4FAF7;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Откуда берётся застой</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Почему возникает лактостаз</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7;margin-bottom:14px">Молоко вырабатывается в дольках груди и должно свободно выходить через протоки. Когда один из протоков сужается или пережимается, молоко скапливается внутри этой дольки — так образуется плотный болезненный участок. Это ещё не воспаление, но без помощи застой способен перейти в мастит — с температурой и более тяжёлым самочувствием.</p>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Чаще всего причина банальна: ребёнок реже прикладывался с этой стороны, случился долгий перерыв между кормлениями ночью, грудь сдавило тесным бельём. Самостоятельно найти именно ту дольку, где скопилось молоко, получается не всегда — специалист нащупывает нужный участок руками и аккуратно его расцеживает.</p>
+  </div>
+</section>
+
+<!-- КАК ПРОХОДИТ ВИЗИТ -->
+<section class="fi" style="background:#fff;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Что происходит на визите</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Как проходит визит специалиста в Бутырском районе</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Точное время визита заранее назвать трудно — специалист ориентируется на ситуацию и не торопится, пока не станет легче. Сначала расспрашивает о самочувствии и осматривает грудь, затем без боли и резких движений, руками, расцеживает уплотнение, не прибегая к молокоотсосу на полную мощность. Дальше показывает удобное положение для кормления, чтобы грудь опорожнялась равномерно, и отвечает на вопросы. Если что-то не получится повторить дома, можно написать специалисту позже.</p>
+  </div>
+</section>
+
 <!-- ЦЕНЫ -->
 <section class="prices-section fi" id="prices">
   <div class="prices-inner">
@@ -293,8 +361,8 @@
       </div>
       <div class="prices-cta">
         <h3>Нужна помощь?</h3>
-        <p>Позвоните — бесплатно расскажем, что делать в вашей ситуации. Работаем в Бутырском районе — приедем в день обращения.</p>
-        <a href="#" class="btn-coral-full" id="pricesBtn">Перезвоните мне →</a>
+        <p>Позвоните, если нужна помощь, и мы разберёмся в вашей ситуации.</p>
+        <a href="#" class="btn-coral-full" id="pricesBtn">Заказать звонок</a>
         <div class="cta-phones">
           <a href="tel:+74957293738">+7 (495) 729-37-38</a>
           
@@ -342,7 +410,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Работаете ли вы и в окрестностях, граничащих с Бутырским районом?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Да — также выезжаем в Отрадное, Марьина Роща и Тимирязевский. Если вы живёте рядом с Бутырским районом — звоните, уточним возможность выезда.</div>
+        <div class="faq-a">Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Больно ли расцеживание?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -354,7 +422,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Что делать, если я не уверена, нужен ли вообще выезд?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Позвоните — оператор бесплатно расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста.</div>
+        <div class="faq-a">Позвоните, оператор расспросит о ситуации и подскажет, можно ли справиться самостоятельно или лучше вызвать специалиста.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Работаете ли вы с проблемами груди, не связанными с ГВ?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -430,12 +498,12 @@
       <div class="ft-col">
         <h5>Районы</h5>
         <ul>
-          <li><a href="/gv-sokolniki">Сокольники</a></li>
-          <li><a href="/gv-medvedkovo">Медведково</a></li>
-          <li><a href="/gv-otradnoe">Отрадное</a></li>
-          <li><a href="/gv-khovrino">Ховрино</a></li>
+          <li><a href="/gv-tushino">Тушино</a></li>
           <li><a href="/gv-mitino">Митино</a></li>
-          <li><a href="/gv-bibirevo">Бибирево</a></li>
+          <li><a href="/gv-strogino">Строгино</a></li>
+          <li><a href="/gv-khovrino">Ховрино</a></li>
+          <li><a href="/gv-medvedkovo">Медведково</a></li>
+          <li><a href="/#districts">Все районы →</a></li>
         </ul>
       </div>
       <div class="ft-col">
