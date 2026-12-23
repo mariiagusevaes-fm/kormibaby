@@ -38,12 +38,12 @@
    "name":"Кормилица — консультант по ГВ в Пушкине",
    "url":"https://kormybaby.ru/gv-pushkino",
    "telephone": "+74957293738",
-   "areaServed":{"@type":"Place","name":"г. Пушкино (МО)"},
+   "areaServed":{"@type":"Place","name":"Пушкинский городской округ (МО)"},
    "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
    "hasCredential":{"@type":"EducationalOccupationalCredential","name":"Медицинская лицензия ЛО-50-01-009051"},
    "breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
      {"@type":"ListItem","position":1,"name":"Главная","item":"https://kormybaby.ru"},
-     {"@type":"ListItem","position":2,"name":"Пушкино","item":"https://kormybaby.ru/gv-pushkino"}
+     {"@type":"ListItem","position":2,"name":"Пушкинский округ","item":"https://kormybaby.ru/gv-pushkino"}
    ]}}
   </script>
   <script type="application/ld+json">
@@ -51,27 +51,42 @@
     {"@type":"Question","name":"Можно вызвать специалиста в Пушкино посреди ночи?","acceptedAnswer":{"@type":"Answer","text":"Да. Центр «Кормилица» работает круглосуточно без выходных. Операторы принимают звонки 24/7, специалист приедет в Пушкино в любое время суток — включая ночь и праздники."}},
     {"@type":"Question","name":"Сколько стоит вызов специалиста по ГВ в Пушкино?","acceptedAnswer":{"@type":"Answer","text":"Выезд специалиста в Пушкино — дневное время 9 000 рублей, вечернее 12 000 рублей, ночь и праздники 15 000 рублей."}},
     {"@type":"Question","name":"Как скоро ждать выезда в Пушкино?","acceptedAnswer":{"@type":"Answer","text":"Специалист приедет в Пушкино в день обращения. Время в пути — обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания."}},
-    {"@type":"Question","name":"Выезжаете ли вы в соседние с Пушкино районы?","acceptedAnswer":{"@type":"Answer","text":"Да — также выезжаем в г. Королёв (МО), г. Мытищи (МО) и г. Ивантеевка (МО). Если вы живёте рядом с Пушкино — звоните, уточним возможность выезда."}},
+    {"@type":"Question","name":"Выезжаете ли вы в другие населённые пункты Пушкинского округа — Ивантеевку, Красноармейск, Софрино?","acceptedAnswer":{"@type":"Answer","text":"Да, регулярно выезжаем по всему округу — в Ивантеевку, Красноармейск, Софрино, Черкизово, а также в любую точку Московской области. Позвоните, и мы уточним время выезда."}},
     {"@type":"Question","name":"Больно ли расцеживание?","acceptedAnswer":{"@type":"Answer","text":"Специалисты работают максимально бережно — большинство мам говорят, что было терпимо, хотя боялись. При правильной технике грудь не должна болеть сильнее, чем при нагрубании."}},
     {"@type":"Question","name":"Хватит ли одного визита специалиста?","acceptedAnswer":{"@type":"Answer","text":"В большинстве случаев — да. В сложных случаях может понадобиться повторный выезд, по вашему желанию приедет тот же специалист."}},
     {"@type":"Question","name":"Опасно ли, если поднялась температура?","acceptedAnswer":{"@type":"Answer","text":"При лактостазе температура — частый, но не опасный симптом, если начать расцеживание быстро. Специалист оценит состояние на месте и скажет, нужна ли дополнительная помощь."}},
     {"@type":"Question","name":"Приедете в выходной или праздник?","acceptedAnswer":{"@type":"Answer","text":"Да, центр работает круглосуточно без выходных, включая праздники — на расписание выезда это не влияет."}}
   ]}
   </script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness",
-   "name":"Кормилица — консультант по ГВ в Пушкине",
-   "description":"Консультант по грудному вскармливанию в Пушкине. Расцеживание лактостаза, прикладывание, помощь с лактацией — выезд на дом круглосуточно.",
-   "url":"https://kormybaby.ru/gv-pushkino",
-   "telephone": "+74957293738",
-   "areaServed":{"@type":"Place","name":"г. Пушкино (МО)"},
-   "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
-   "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Медицинская лицензия ЛО-50-01-009051"}}
-  </script>
     <link rel="stylesheet" href="/css/district.css">
 
   <link href="/fonts/fonts.css" rel="stylesheet" />
-
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .urgency-phones{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{
+        padding:24px 20px 36px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
+      .local-hero-grid{gap:20px}
+    }
+    .call-feature span:first-child{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:18px;height:18px;border-radius:50%;flex-shrink:0;
+      background:var(--mint);color:#fff;font-size:11px;font-weight:800;
+      font-style:normal;
+    }
+  </style>
 </head>
 <body>
 
@@ -96,7 +111,7 @@
           <option>Другое</option>
         </select>
       </div>
-      <button class="modal-btn" id="modalSend">Перезвоните мне →</button>
+      <button class="modal-btn" id="modalSend">Заказать звонок</button>
       <p class="modal-note">Нажимая кнопку, вы соглашаетесь с <a href="/privacy">политикой конфиденциальности</a></p>
     </div>
   </div>
@@ -144,13 +159,32 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Пушкино — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Лактостаз, боль, трещины? Специалист приедет и поможет уже сегодня. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
@@ -158,32 +192,29 @@
 <section class="local-hero">
   <div class="local-hero-inner">
     <nav class="breadcrumb" aria-label="Хлебные крошки">
-      <a href="/">Главная</a><span aria-hidden="true">→</span>
-      <span class="breadcrumb-cur" aria-current="page">Специалист по ГВ в Пушкино</span>
+      <a href="/">Главная</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-cur" aria-current="page">Пушкинский округ</span>
     </nav>
     <div class="local-hero-grid">
       <div>
-        <div class="local-eyebrow">г. Пушкино · Ближнее Подмосковье — север</div>
-        <h1>Консультант по ГВ и лактации в Пушкине — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» выезжает в Пушкино с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.  Наш консультант по ГВ и лактации в Пушкине приедет к вам домой в день обращения.</p>
-        <div class="local-hero-btns">
-        </div>
+        <h1>Консультант по ГВ и лактации в Пушкине выезжает на дом</h1>
+        <p class="local-hero-desc">Центр «Кормилица» помогает с 2006 года: расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ в любое время суток.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
-        <div class="call-card-sub">Перезвоним в течение 5 минут. Скажем примерное время приезда.</div>
-        <a href="#" class="call-btn" id="cardBtn">Перезвоните мне →</a>
+        <div class="call-card-sub">Свяжемся в течение 5 минут и скажем примерное время приезда.</div>
+        <a href="#" class="call-btn" id="cardBtn">Заказать звонок</a>
         <div class="call-phones">
           <a href="tel:+74957293738">📞 +7 (495) 729-37-38</a>
-          
+
         </div>
         <hr class="call-divider" />
         <div class="call-features">
-          <div class="call-feature"><span>✅</span>Выезд в день обращения</div>
-          <div class="call-feature"><span>✅</span>Работаем круглосуточно</div>
-          <div class="call-feature"><span>✅</span>Медицинская лицензия</div>
-          <div class="call-feature"><span>✅</span>Стаж специалистов от 16 лет</div>
-          
+          <div class="call-feature"><span>✓</span>Выезд в день обращения</div>
+          <div class="call-feature"><span>✓</span>Работаем круглосуточно</div>
+          <div class="call-feature"><span>✓</span>Медицинская лицензия</div>
+          <div class="call-feature"><span>✓</span>Стаж специалистов от 16 лет</div>
+
         </div>
       </div>
     </div>
@@ -218,9 +249,9 @@
 
 <section class="services-section fi">
   <div class="services-inner">
-    <div class="sec-eyebrow">Услуги в Пушкине</div>
+    <div class="sec-eyebrow">Наши услуги</div>
     <h2 class="sec-ttl">Чем можем помочь</h2>
-    <p class="sec-desc">Специалисты центра «Кормилица» приезжают по всему Пушкино и соседним районам: г. Королёв (МО), г. Мытищи (МО), г. Ивантеевка (МО), г. Щёлково (МО). Работаем 24/7 включая праздники.</p>
+    <p class="sec-desc">Специалисты центра «Кормилица» приезжают в Пушкино, а также готовы выехать в любую точку Московской области. Работаем 24/7, включая праздники.</p>
     <div class="services-grid">
       <div class="svc-card">
         <span class="svc-ico">🤱</span>
@@ -250,19 +281,20 @@
 <!-- О РАЙОНЕ -->
 <section class="local-info fi">
   <div class="local-info-inner">
-    
-    <h2 class="sec-ttl">Работаем по всему Пушкино</h2>
+    <div class="sec-eyebrow">О городе и округе</div>
+    <h2 class="sec-ttl">Приедем в любую точку Пушкинского округа в тот же день</h2>
     <div class="local-info-grid">
       <div>
-        <p>Пушкино — один из крупнейших городов Подмосковья, вплотную примыкающий к Москве с севера. Активная застройка, много молодых семей — выезжаем сюда круглосуточно.</p>
-        <p>Также выезжаем в соседние районы: <strong>г. Королёв (МО), г. Мытищи (МО), г. Ивантеевка (МО)</strong>. Время в пути зависит от загруженности дорог — обычно около 2 часов.</p>
+        <p>Пушкино — один из крупнейших городов Подмосковья, вплотную примыкающий к Москве с севера. Но округ не ограничивается самим городом: с 2019 года в его состав входят Софрино, Ашукино, Черкизово и ряд сельских поселений, а с декабря 2020 года — ещё и бывшие самостоятельные города Ивантеевка и Красноармейск.</p>
+        <p style="margin-top:14px">В Ивантеевке и Красноармейске работают свои детские поликлиники (улица Адмирала Жильцова, 3А и микрорайон Северный, 1а соответственно), в Софрино — детская поликлиника №6 (улица Тютчева, 18). На северо-востоке округа, у платформы Тарасовская, расположен дачный посёлок Черкизово с элитными коттеджами стоимостью от 20 млн рублей.</p>
+        <p style="margin-top:14px">Роды в самом Пушкино принимает перинатальный центр Пушкинской клинической больницы им. проф. В.Н. Розанова (улица Авиационная, 35). Для планового наблюдения за ребёнком работает детская поликлиника №1 (Московский проспект, 40). Выезжаем в любую часть округа.</p>
       </div>
       <div class="area-facts">
         <div class="area-fact">
           <span class="area-fact-ico">📍</span>
           <div class="area-fact-body">
-            <strong>Соседние районы</strong>
-            г. Королёв (МО), г. Мытищи (МО), г. Ивантеевка (МО)
+            <strong>Зона выезда</strong>
+            Вся Московская область и соседние регионы
           </div>
         </div>
         <div class="area-fact">
@@ -288,7 +320,7 @@
 <section class="prices-section fi" id="prices">
   <div class="prices-inner">
     <div class="sec-eyebrow">Стоимость</div>
-    <h2 class="sec-ttl">Цены на услуги в Пушкине</h2>
+    <h2 class="sec-ttl">Цены на услуги</h2>
     <div class="prices-grid">
       <div class="price-rows">
         <div class="price-row"><span class="price-row-name">5 вопросов в WhatsApp специалисту</span><span class="price-row-amount">500 ₽</span></div>
@@ -299,8 +331,8 @@
       </div>
       <div class="prices-cta">
         <h3>Нужна помощь?</h3>
-        <p>Позвоните — бесплатно расскажем, что делать в вашей ситуации. Работаем в Пушкине — приедем в день обращения.</p>
-        <a href="#" class="btn-coral-full" id="pricesBtn">Перезвоните мне →</a>
+        <p>Позвоните, если нужна помощь, и мы разберёмся в вашей ситуации.</p>
+        <a href="#" class="btn-coral-full" id="pricesBtn">Заказать звонок</a>
         <div class="cta-phones">
           <a href="tel:+74957293738">+7 (495) 729-37-38</a>
           
@@ -347,8 +379,8 @@
         <div class="faq-a">Специалист приедет в Пушкино в день обращения. Время в пути — обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Выезжаете ли вы в соседние с Пушкино районы?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Да — также выезжаем в г. Королёв (МО), г. Мытищи (МО) и г. Ивантеевка (МО). Если вы живёте рядом с Пушкино — звоните, уточним возможность выезда.</div>
+        <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Выезжаете ли вы в другие населённые пункты Пушкинского округа — Ивантеевку, Красноармейск, Софрино?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">Да, регулярно выезжаем по всему округу — в Ивантеевку, Красноармейск, Софрино, Черкизово, а также в любую точку Московской области. Позвоните, и мы уточним время выезда.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Больно ли расцеживание?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -436,11 +468,12 @@
       <div class="ft-col">
         <h5>Районы</h5>
         <ul>
-          <li><a href="/gv-korolev">Королёв</a></li>
-          <li><a href="/gv-mytishchi">Мытищи</a></li>
-          <li><a href="/gv-shchelkovo">Щёлково</a></li>
-          <li><a href="/gv-dolgoprudny">Долгопрудный</a></li>
+          <li><a href="/gv-tushino">Тушино</a></li>
+          <li><a href="/gv-mitino">Митино</a></li>
+          <li><a href="/gv-strogino">Строгино</a></li>
+          <li><a href="/gv-khovrino">Ховрино</a></li>
           <li><a href="/gv-medvedkovo">Медведково</a></li>
+          <li><a href="/#districts">Все районы →</a></li>
         </ul>
       </div>
       <div class="ft-col">
