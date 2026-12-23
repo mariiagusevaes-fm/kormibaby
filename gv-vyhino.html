@@ -50,27 +50,42 @@
     {"@type":"Question","name":"Приедет ли специалист по ГВ в Выхино-Жулебино ночью?","acceptedAnswer":{"@type":"Answer","text":"Да. Центр «Кормилица» работает круглосуточно без выходных. Операторы принимают звонки 24/7, специалист приедет в Выхино-Жулебино в любое время суток — включая ночь и праздники."}},
     {"@type":"Question","name":"Какая цена на выезд специалиста в Выхино-Жулебино?","acceptedAnswer":{"@type":"Answer","text":"Выезд специалиста в Выхино-Жулебино — дневное время 9 000 рублей, вечернее 12 000 рублей, ночь и праздники 15 000 рублей."}},
     {"@type":"Question","name":"Сколько ждать специалиста в Выхино-Жулебино?","acceptedAnswer":{"@type":"Answer","text":"Специалист приедет в Выхино-Жулебино в день обращения. Время в пути — обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания."}},
-    {"@type":"Question","name":"Приедете ли в районы по соседству с Выхино?","acceptedAnswer":{"@type":"Answer","text":"Да — также выезжаем в Жулебино, Люблино и Некрасовка. Если вы живёте рядом с Выхино — звоните, уточним возможность выезда."}},
+    {"@type":"Question","name":"Приедете ли в окрестности, граничащие с Выхино-Жулебино?","acceptedAnswer":{"@type":"Answer","text":"Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город."}},
     {"@type":"Question","name":"Хватит ли одного визита специалиста?","acceptedAnswer":{"@type":"Answer","text":"В большинстве случаев — да. В сложных случаях может понадобиться повторный выезд, по вашему желанию приедет тот же специалист."}},
     {"@type":"Question","name":"Нужно ли готовиться к визиту специалиста?","acceptedAnswer":{"@type":"Answer","text":"Специальная подготовка не нужна — возьмите полотенце и бюстгальтер для кормления, если удобно. Остальное привезёт с собой специалист."}},
     {"@type":"Question","name":"Какое у специалистов образование?","acceptedAnswer":{"@type":"Answer","text":"Каждый специалист центра «Кормилица» — акушерка или медсестра с дополнительной подготовкой по грудному вскармливанию. Центр работает по лицензии ЛО-50-01-009051."}},
     {"@type":"Question","name":"Работаете ли вы с проблемами груди, не связанными с ГВ?","acceptedAnswer":{"@type":"Answer","text":"Специалисты центра специализируются именно на грудном вскармливании — лактостазе, мастите, прикладывании и лактации. По другим вопросам маммологии лучше обратиться к профильному врачу."}}
   ]}
   </script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness",
-   "name":"Кормилица — консультант по ГВ в Выхино-Жулебино",
-   "description":"Консультант по грудному вскармливанию в Выхине. Расцеживание лактостаза, прикладывание, помощь с лактацией — выезд на дом круглосуточно.",
-   "url":"https://kormybaby.ru/gv-vyhino",
-   "telephone": "+74957293738",
-   "areaServed":{"@type":"Place","name":"Выхино-Жулебино, Москва"},
-   "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
-   "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Медицинская лицензия ЛО-50-01-009051"}}
-  </script>
     <link rel="stylesheet" href="/css/district.css">
 
   <link href="/fonts/fonts.css" rel="stylesheet" />
-
+  <style>
+    @media(max-width:768px){
+      .urgency-txt span{display:none}
+      .urgency-phones{display:none}
+      .breadcrumb{margin-bottom:12px}
+      .local-eyebrow{margin-bottom:8px}
+      .local-hero h1{margin-bottom:12px}
+      .local-hero-desc{margin-bottom:0}
+      .local-hero{
+        padding:24px 20px 36px;
+        box-sizing:border-box;
+        min-height:100vh;
+        min-height:calc(100dvh - var(--hero-fill-offset, 160px));
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+      }
+      .local-hero-grid{gap:20px}
+    }
+    .call-feature span:first-child{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:18px;height:18px;border-radius:50%;flex-shrink:0;
+      background:var(--mint);color:#fff;font-size:11px;font-weight:800;
+      font-style:normal;
+    }
+  </style>
 </head>
 <body>
 
@@ -95,7 +110,7 @@
           <option>Другое</option>
         </select>
       </div>
-      <button class="modal-btn" id="modalSend">Перезвоните мне →</button>
+      <button class="modal-btn" id="modalSend">Заказать звонок</button>
       <p class="modal-note">Нажимая кнопку, вы соглашаетесь с <a href="/privacy">политикой конфиденциальности</a></p>
     </div>
   </div>
@@ -143,13 +158,32 @@
 <!-- URGENCY -->
 <div class="urgency">
   <div class="urgency-in">
-    <div class="urgency-txt">🤱 Специалист по ГВ в Выхино-Жулебино — выезд в день обращения. <span>Расцеживание лактостаза · Прикладывание · Консультации</span></div>
+    <div class="urgency-txt">🤱 Лактостаз, боль, трещины? Специалист приедет и поможет уже сегодня. <span>Выезд в день обращения · круглосуточно</span></div>
     <div class="urgency-phones">
       <a href="tel:+74957293738">+7 (495) 729-37-38</a>
-      
+
     </div>
   </div>
 </div>
+
+<script>
+  (function() {
+    function updateHeroFillOffset() {
+      if (window.innerWidth > 768) {
+        document.documentElement.style.removeProperty('--hero-fill-offset');
+        return;
+      }
+      var header = document.getElementById('hdr');
+      var urgency = document.querySelector('.urgency');
+      var offset = (header ? header.offsetHeight : 0) + (urgency ? urgency.offsetHeight : 0);
+      document.documentElement.style.setProperty('--hero-fill-offset', offset + 'px');
+    }
+    updateHeroFillOffset();
+    window.addEventListener('resize', updateHeroFillOffset);
+    window.addEventListener('orientationchange', updateHeroFillOffset);
+    window.addEventListener('load', updateHeroFillOffset);
+  })();
+</script>
 
 <main id="main-content">
 
@@ -157,32 +191,29 @@
 <section class="local-hero">
   <div class="local-hero-inner">
     <nav class="breadcrumb" aria-label="Хлебные крошки">
-      <a href="/">Главная</a><span aria-hidden="true">→</span>
-      <span class="breadcrumb-cur" aria-current="page">Специалист по ГВ в Выхино-Жулебино</span>
+      <a href="/">Главная</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-cur" aria-current="page">Выхино-Жулебино</span>
     </nav>
     <div class="local-hero-grid">
       <div>
-        <div class="local-eyebrow">Выхино-Жулебино · ЮВАО — юго-восток Москвы</div>
-        <h1>Консультант по ГВ и лактации в Выхино — специалист выезжает на дом</h1>
-        <p class="local-hero-desc">Центр «Кормилица» выезжает в Выхино-Жулебино с 2006 года. Приедем в любое время суток — расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ.  Наш консультант по ГВ и лактации в Выхино приедет к вам домой в день обращения.</p>
-        <div class="local-hero-btns">
-        </div>
+        <h1>Консультант по ГВ и лактации в Выхино-Жулебино выезжает на дом</h1>
+        <p class="local-hero-desc">Помогаем с 2006 года: расцедим лактостаз, поможем с прикладыванием, ответим на любые вопросы по ГВ в любое время суток.</p>
         </div>
       <div class="call-card fi">
         <div class="call-card-ttl">Вызвать специалиста</div>
-        <div class="call-card-sub">Перезвоним в течение 5 минут. Скажем примерное время приезда.</div>
-        <a href="#" class="call-btn" id="cardBtn">Перезвоните мне →</a>
+        <div class="call-card-sub">Свяжемся в течение 5 минут и скажем примерное время приезда.</div>
+        <a href="#" class="call-btn" id="cardBtn">Заказать звонок</a>
         <div class="call-phones">
           <a href="tel:+74957293738">📞 +7 (495) 729-37-38</a>
-          
+
         </div>
         <hr class="call-divider" />
         <div class="call-features">
-          <div class="call-feature"><span>✅</span>Выезд в день обращения</div>
-          <div class="call-feature"><span>✅</span>Работаем круглосуточно</div>
-          <div class="call-feature"><span>✅</span>Медицинская лицензия</div>
-          <div class="call-feature"><span>✅</span>Стаж специалистов от 16 лет</div>
-          
+          <div class="call-feature"><span>✓</span>Выезд в день обращения</div>
+          <div class="call-feature"><span>✓</span>Работаем круглосуточно</div>
+          <div class="call-feature"><span>✓</span>Медицинская лицензия</div>
+          <div class="call-feature"><span>✓</span>Стаж специалистов от 16 лет</div>
+
         </div>
       </div>
     </div>
@@ -219,7 +250,7 @@
   <div class="services-inner">
     <div class="sec-eyebrow">Услуги в Выхино-Жулебино</div>
     <h2 class="sec-ttl">Чем можем помочь</h2>
-    <p class="sec-desc">Специалисты центра «Кормилица» приезжают по всему Выхино-Жулебино и соседним районам: Жулебино, Люблино, Некрасовка, Котельники. Работаем 24/7 включая праздники.</p>
+    <p class="sec-desc">Специалисты центра «Кормилица» приезжают в Выхино-Жулебино, а также готовы выехать в любую точку Московской области. Работаем 24/7, включая праздники.</p>
     <div class="services-grid">
       <div class="svc-card">
         <span class="svc-ico">🤱</span>
@@ -249,19 +280,19 @@
 <!-- О РАЙОНЕ -->
 <section class="local-info fi">
   <div class="local-info-inner">
-    
+    <div class="sec-eyebrow">О районе</div>
     <h2 class="sec-ttl">Работаем по всему Выхино-Жулебино</h2>
     <div class="local-info-grid">
       <div>
-        <p>Выхино-Жулебино — большой, плотно застроенный район на юго-востоке Москвы с множеством молодых семей. Наши специалисты хорошо знают этот район и приезжают сюда регулярно.</p>
-        <p>Также выезжаем в соседние районы: <strong>Жулебино, Люблино, Некрасовка</strong>. Время в пути зависит от загруженности дорог — обычно около 2 часов.</p>
+        <p>Выхино-Жулебино — большой, плотно застроенный район на юго-востоке Москвы, в ЮВАО, с множеством молодых семей.</p>
+        <p style="margin-top:14px">Беременных из района направляют в родильный дом №8 ГКБ №15 им. О.М. Филатова (Самаркандский бульвар, 3) — там же работает женская консультация. Для планового наблюдения за ребёнком работает детская поликлиника №143 (улица Авиаконструктора Миля, 5, корпус 1).</p>
       </div>
       <div class="area-facts">
         <div class="area-fact">
           <span class="area-fact-ico">📍</span>
           <div class="area-fact-body">
-            <strong>Соседние районы</strong>
-            Жулебино, Люблино, Некрасовка
+            <strong>Зона выезда</strong>
+            Вся Московская область и соседние регионы
           </div>
         </div>
         <div class="area-fact">
@@ -283,6 +314,41 @@
   </div>
 </section>
 
+<!-- КОГДА ЗВОНИТЬ -->
+<section class="fi" style="background:#fff;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Когда нужна помощь</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Когда стоит позвонить в Выхино-Жулебино</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7;margin-bottom:18px">Разобраться самой, насколько серьёзна ситуация с грудью, бывает сложно, особенно если сталкиваешься с этим впервые. Вот признаки, при которых лучше не затягивать со звонком:</p>
+    <ul style="font-size:15px;color:#1C2B25;line-height:1.9;padding-left:22px;margin:0">
+      <li>В груди прощупывается плотный болезненный участок, который не исчезает после кормления</li>
+      <li>Температура тела поднялась одновременно с появлением уплотнения</li>
+      <li>Грудь покраснела или стала горячей на ощупь в одном месте</li>
+      <li>Малыш беспокоится у груди, плачет или отказывается от одной стороны</li>
+      <li>Непонятно, что делать дальше, и хочется, чтобы ситуацию оценил специалист</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ПРИЧИНЫ -->
+<section class="fi" style="background:#F4FAF7;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Откуда берётся застой</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Почему возникает лактостаз</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7;margin-bottom:14px">Грудь разделена на дольки, и у каждой свой выводной проток. Когда проток одной из долек пережимается, молоко из неё перестаёт выходить и скапливается внутри — ткань вокруг уплотняется и начинает болеть. Так появляется лактостаз.</p>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Обычно виновата бытовая причина: тесное бельё, долгий перерыв между кормлениями ночью, сон в одной и той же позе или ребёнок, который реже прикладывается к одной груди. Найти именно ту дольку, где застряло молоко, и аккуратно расцедить её самостоятельно получается не всегда — с этим помогает специалист.</p>
+  </div>
+</section>
+
+<!-- КАК ПРОХОДИТ ВИЗИТ -->
+<section class="fi" style="background:#fff;padding:52px 40px;border-top:1px solid #E2EDE8">
+  <div style="max-width:900px;margin:0 auto">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#4A9B7F;margin-bottom:10px">Что происходит на визите</div>
+    <h2 style="font-family:'Lora',serif;font-size:clamp(20px,2.6vw,26px);font-weight:500;color:#1C2B25;margin-bottom:18px">Как проходит визит специалиста в Выхино-Жулебино</h2>
+    <p style="font-size:15px;color:#4A5A52;line-height:1.7">Специалист сначала расспрашивает о самочувствии: когда появилось уплотнение, была ли температура, как давно родился малыш. Дальше руками, бережно и без резких движений, расцеживает проблемный участок — без молокоотсоса на полную мощность и без лишней боли. После этого подсказывает удобную позу для следующих кормлений, чтобы грудь опорожнялась равномерно, и отвечает на все вопросы. Если что-то останется непонятным, можно написать специалисту позже.</p>
+  </div>
+</section>
+
 <!-- ЦЕНЫ -->
 <section class="prices-section fi" id="prices">
   <div class="prices-inner">
@@ -298,8 +364,8 @@
       </div>
       <div class="prices-cta">
         <h3>Нужна помощь?</h3>
-        <p>Позвоните — бесплатно расскажем, что делать в вашей ситуации. Работаем в Выхино — приедем в день обращения.</p>
-        <a href="#" class="btn-coral-full" id="pricesBtn">Перезвоните мне →</a>
+        <p>Позвоните, если нужна помощь, и мы разберёмся в вашей ситуации.</p>
+        <a href="#" class="btn-coral-full" id="pricesBtn">Заказать звонок</a>
         <div class="cta-phones">
           <a href="tel:+74957293738">+7 (495) 729-37-38</a>
           
@@ -346,8 +412,8 @@
         <div class="faq-a">Специалист приедет в Выхино-Жулебино в день обращения. Время в пути — обычно около 2 часов в зависимости от загруженности дорог. Позвоните, и оператор скажет примерное время ожидания.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Приедете ли в районы по соседству с Выхино?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Да — также выезжаем в Жулебино, Люблино и Некрасовка. Если вы живёте рядом с Выхино — звоните, уточним возможность выезда.</div>
+        <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Приедете ли в окрестности, граничащие с Выхино-Жулебино?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">Да, специалисты выезжают по всей Московской области и даже в соседние регионы. Позвоните, и мы уточним возможность выезда в ваш город.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" data-faq="true" aria-expanded="false"><span class="faq-q-text">Хватит ли одного визита специалиста?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -435,13 +501,12 @@
       <div class="ft-col">
         <h5>Районы</h5>
         <ul>
-          <li><a href="/gv-kuzminki">Кузьминки</a></li>
-          <li><a href="/gv-nekrasovka">Некрасовка</a></li>
-          <li><a href="/gv-lubertsy">Люберцы</a></li>
-          <li><a href="/gv-marino">Марьино</a></li>
-          <li><a href="/gv-novogireevo">Новогиреево</a></li>
-          <li><a href="/gv-perovo">Перово</a></li>
-          <li><a href="/gv-novokosino">Новокосино</a></li>
+          <li><a href="/gv-tushino">Тушино</a></li>
+          <li><a href="/gv-mitino">Митино</a></li>
+          <li><a href="/gv-strogino">Строгино</a></li>
+          <li><a href="/gv-khovrino">Ховрино</a></li>
+          <li><a href="/gv-medvedkovo">Медведково</a></li>
+          <li><a href="/#districts">Все районы →</a></li>
         </ul>
       </div>
       <div class="ft-col">
